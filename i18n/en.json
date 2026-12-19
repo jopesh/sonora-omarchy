@@ -1,0 +1,14 @@
+{
+  "tooltip.idle": "Sonora",
+  "nothingPlaying": "Nothing playing",
+  "previous": "Previous",
+  "play": "Play",
+  "pause": "Pause",
+  "next": "Next",
+  "shuffle.on": "Shuffle is on",
+  "shuffle.off": "Shuffle is off",
+  "repeat.off": "Repeat is off",
+  "repeat.all": "Repeating the queue",
+  "repeat.track": "Repeating this track",
+  "show": "Show Sonora"
+}

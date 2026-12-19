@@ -1,0 +1,21 @@
+#!/bin/bash
+# Omarchy theme-set hook: hands the freshly rendered Sonora theme to Sonora.
+#
+# Omarchy renders theme/sonora.json.tpl into the current theme on every theme
+# change. Sonora only reads regular .json files from its themes folder (it
+# skips symlinks), so the result is copied in rather than linked. Sonora
+# watches the folder and repaints on its own. The copy goes through a temp file
+# in the same folder and a rename, so Sonora never reads it half-written.
+
+src="$HOME/.local/state/omarchy/current/theme/sonora.json"
+dir="$HOME/.config/sonora/themes"
+
+[[ -f $src ]] || exit 0
+mkdir -p "$dir" || exit 0
+
+tmp=$(mktemp "$dir/.omarchy.json.XXXXXX") || exit 0
+if cp "$src" "$tmp" && chmod 644 "$tmp"; then
+  mv -f "$tmp" "$dir/omarchy.json"
+else
+  rm -f "$tmp"
+fi

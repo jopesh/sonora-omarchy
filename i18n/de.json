@@ -1,0 +1,14 @@
+{
+  "tooltip.idle": "Sonora",
+  "nothingPlaying": "Es wird nichts abgespielt",
+  "previous": "Zurück",
+  "play": "Abspielen",
+  "pause": "Pause",
+  "next": "Weiter",
+  "shuffle.on": "Zufallswiedergabe ist an",
+  "shuffle.off": "Zufallswiedergabe ist aus",
+  "repeat.off": "Wiederholen ist aus",
+  "repeat.all": "Warteschlange wird wiederholt",
+  "repeat.track": "Dieser Titel wird wiederholt",
+  "show": "Sonora anzeigen"
+}

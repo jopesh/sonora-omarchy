@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "john.sonora",
+  "name": "Sonora",
+  "version": "0.1.0",
+  "author": "john",
+  "license": "MIT",
+  "description": "Bar widget for the Sonora music player: shows what's playing, plays, skips, seeks, shuffles and repeats, and brings Sonora's window back.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Sonora",
+    "description": "Sonora's now-playing controls, shown while Sonora is running.",
+    "category": "Media",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
