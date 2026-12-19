@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "id": "john.sonora",
+  "id": "jopesh.sonora",
   "name": "Sonora",
   "version": "0.1.0",
-  "author": "john",
+  "author": "jopesh",
   "license": "MIT",
   "description": "Bar widget for the Sonora music player: shows what's playing, plays, skips, seeks, shuffles and repeats, and brings Sonora's window back.",
   "kinds": [

@@ -11,7 +11,7 @@ import "Sonora.js" as Sonora
 // pauses, right click brings Sonora's window back, and the wheel skips.
 BarWidget {
   id: root
-  moduleName: "john.sonora"
+  moduleName: "jopesh.sonora"
 
   // Quickshell's player list is a live model; picking Sonora out of it
   // follows players coming and going without asking the bus again.

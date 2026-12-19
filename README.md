@@ -2,7 +2,7 @@
 
 Fits the [Sonora](https://github.com/sonorahq/sonora) music player into [Omarchy](https://omarchy.org):
 
-- **A bar widget** (`john.sonora`) that shows what Sonora is playing and opens a now-playing card with transport controls, seeking, shuffle and repeat.
+- **A bar widget** (`jopesh.sonora`) that shows what Sonora is playing and opens a now-playing card with transport controls, seeking, shuffle and repeat.
 - **A theme** that makes Sonora follow the current Omarchy theme. It repaints live whenever you switch themes.
 
 ## Requirements
@@ -23,8 +23,8 @@ git clone https://github.com/jopesh/sonora-omarchy.git ~/Work/sonora-omarchy
 The repo folder is the plugin. Link it into the shell and put it on the bar:
 
 ```bash
-ln -s ~/Work/sonora-omarchy ~/.config/omarchy/plugins/john.sonora
-omarchy bar put john.sonora --section right
+ln -s ~/Work/sonora-omarchy ~/.config/omarchy/plugins/jopesh.sonora
+omarchy bar put jopesh.sonora --section right
 ```
 
 Use `--after <widget-id>` instead of `--section` to choose its exact place.
@@ -52,7 +52,7 @@ From then on it changes every time you change your Omarchy theme.
 ### Uninstall
 
 ```bash
-rm ~/.config/omarchy/plugins/john.sonora \
+rm ~/.config/omarchy/plugins/jopesh.sonora \
    ~/.config/omarchy/themed/sonora.json.tpl \
    ~/.config/omarchy/hooks/theme-set.d/20-sonora-theme \
    ~/.config/sonora/themes/omarchy.json
